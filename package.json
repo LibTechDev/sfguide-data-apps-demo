@@ -8,16 +8,16 @@
         "dev": "nodemon app.js"
     },
     "dependencies": {
-        "artillery": "^1.7.2",
+        "artillery": "^2.0.34",
         "async": "^3.2.4",
         "commander": "^5.1.0",
         "connect-timeout": "^1.9.0",
-        "express": "^4.18.1",
+        "express": "^4.22.3",
         "generic-pool": "^3.7.8",
-        "moment": "^2.29.4",
-        "morgan": "^1.10.0",
+        "moment": "^2.31.0",
+        "morgan": "^1.12.1",
         "normalize-url": "^4.5.1",
-        "snowflake-sdk": "^1.6.12",
+        "snowflake-sdk": "^3.3.0",
         "underscore": "^1.13.4",
         "xmlhttprequest-ssl": "^1.6.3"
     },
